@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T05:21:29+00:00",
+ "generatedAt": "2026-11-28T20:04:07+00:00",
  "packages": [
   {
    "id": "cozycore",
@@ -62,15 +62,10 @@
    },
    "ios": {
     "live": {
-     "version": "1.17",
-     "date": "2026-11-10"
-    },
-    "review": {
      "version": "1.18",
-     "state": "WAITING_FOR_REVIEW",
-     "release": "MANUAL",
-     "submitted": "2026-11-27T19:20:50.763Z"
+     "date": "2026-11-27"
     },
+    "review": null,
     "testflight": {
      "version": "1.18",
      "build": "61",
@@ -139,21 +134,21 @@
     "reactive": "1.1.2"
    },
    "project": {
-    "version": "1.1",
-    "androidCode": "13"
+    "version": "1.2",
+    "androidCode": "14"
    },
    "bundle": "com.mtafasahin.tapaway",
    "android": {
     "production": null,
     "open": null,
     "closed": {
-     "version": "1.1",
-     "code": "13",
+     "version": "1.2",
+     "code": "15",
      "rollout": null
     },
     "internal": {
-     "version": "1.1",
-     "code": "13",
+     "version": "1.2",
+     "code": "15",
      "rollout": null
     }
    },
@@ -164,9 +159,9 @@
     },
     "review": null,
     "testflight": {
-     "version": "1.1",
-     "build": "24",
-     "date": "2026-11-21",
+     "version": "1.2",
+     "build": "28",
+     "date": "2026-11-28",
      "expired": false
     }
    }

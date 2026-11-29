@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T20:04:07+00:00",
+ "generatedAt": "2026-11-29T07:07:58+00:00",
  "packages": [
   {
    "id": "cozycore",
@@ -38,8 +38,8 @@
     "reactive": "1.1.2"
    },
    "project": {
-    "version": "1.18",
-    "androidCode": "50"
+    "version": "1.19",
+    "androidCode": "51"
    },
    "bundle": "com.mtafasahin.blockiotimerush",
    "android": {

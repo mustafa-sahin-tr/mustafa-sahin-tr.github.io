@@ -162,7 +162,9 @@ class GooglePlay:
             if name and releases:
                 release = releases[0]
                 codes = release.get("versionCodes", [])
-                result[name] = {"version": (release.get("name") or "").split("-")[0] or None,
+                # Release names vary by game: '1.18-50', 'android-1.1.1-413'. Take the first dotted version in the name.
+                version = re.search(r"\d+(?:\.\d+)+", release.get("name") or "")
+                result[name] = {"version": version.group(0) if version else None,
                                 "code": max(codes, key=int) if codes else None,
                                 "rollout": release.get("userFraction") if release["status"] == "inProgress" else None}
         return result

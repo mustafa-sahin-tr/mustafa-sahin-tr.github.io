@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T11:18:16+00:00",
+ "generatedAt": "2026-11-29T20:32:08+00:00",
  "packages": [
   {
    "id": "cozycore",
@@ -67,9 +67,9 @@
     },
     "review": {
      "version": "1.19",
-     "state": "WAITING_FOR_REVIEW",
+     "state": "PENDING_DEVELOPER_RELEASE",
      "release": "MANUAL",
-     "submitted": "2026-11-29T11:17:32.096Z"
+     "submitted": null
     },
     "testflight": {
      "version": "1.19",

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T13:59:32+00:00",
+ "generatedAt": "2026-12-01T02:05:45+00:00",
  "packages": [
   {
    "id": "cozycore",
@@ -33,13 +33,13 @@
    "repo": "MustyBlockBlast",
    "planned": false,
    "pins": {
-    "cozycore": "0.87.0",
+    "cozycore": "0.90.0",
     "mobileservices": "1.6.0",
     "reactive": "1.1.2"
    },
    "project": {
-    "version": "1.19",
-    "androidCode": "51"
+    "version": "1.20",
+    "androidCode": "52"
    },
    "bundle": "com.mtafasahin.blockiotimerush",
    "android": {
@@ -65,10 +65,15 @@
      "version": "1.19",
      "date": "2026-11-29"
     },
-    "review": null,
+    "review": {
+     "version": "1.20",
+     "state": "PENDING_DEVELOPER_RELEASE",
+     "release": "MANUAL",
+     "submitted": null
+    },
     "testflight": {
      "version": "1.20",
-     "build": "67",
+     "build": "69",
      "date": "2026-11-30",
      "expired": false
     }
@@ -171,7 +176,7 @@
    "repo": "sudoku",
    "planned": false,
    "pins": {
-    "cozycore": "0.88.0",
+    "cozycore": "0.90.0",
     "mobileservices": "1.6.0",
     "reactive": "1.1.2"
    },

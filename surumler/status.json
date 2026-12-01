@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T07:15:57+00:00",
+ "generatedAt": "2026-12-01T09:07:04+00:00",
  "packages": [
   {
    "id": "cozycore",
@@ -337,7 +337,7 @@
     "reactive": "1.1.2"
    },
    "project": {
-    "version": "1.0",
+    "version": "1.1",
     "androidCode": "1"
    },
    "bundle": "com.mtafasahin.pim",
@@ -356,11 +356,16 @@
      "version": "1.0",
      "date": "2026-11-13"
     },
-    "review": null,
+    "review": {
+     "version": "1.1",
+     "state": "WAITING_FOR_REVIEW",
+     "release": "MANUAL",
+     "submitted": "2026-12-01T09:05:57.253Z"
+    },
     "testflight": {
-     "version": "1.0",
-     "build": "1",
-     "date": "2026-11-18",
+     "version": "1.1",
+     "build": "2",
+     "date": "2026-12-01",
      "expired": false
     }
    }

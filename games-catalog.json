@@ -34,7 +34,7 @@
       "tagline": { "tr": "Her gün herkese aynı sudoku: arkadaşlarınla ve çemberlerinle yarış", "en": "The same sudoku for everyone each day: race your friends and circles" },
       "iconUrl": "https://mustafa-sahin-tr.github.io/games-catalog-icons/sudoku.png",
       "appStoreId": "6829494366",
-      "playPackage": ""
+      "playPackage": "com.mtafasahin.sudokutimerush"
     },
     {
       "key": "terazi",
@@ -61,6 +61,15 @@
       "tagline": { "tr": "Pimi çek, bilyeyi kendi renginin kabına düşür", "en": "Pull the pins and drop each ball into its own colour cup" },
       "iconUrl": "https://mustafa-sahin-tr.github.io/games-catalog-icons/pim.png",
       "appStoreId": "6834681200",
+      "playPackage": ""
+    },
+    {
+      "key": "piksel",
+      "bundleId": "com.mtafasahin.piksel",
+      "name": { "tr": "Stitch Hoop", "en": "Stitch Hoop" },
+      "tagline": { "tr": "3D yün oyuncakları ve örgü resimleri ilmek ilmek sök", "en": "Unravel 3D wool toys and knit pictures, one stitch at a time" },
+      "iconUrl": "https://mustafa-sahin-tr.github.io/games-catalog-icons/piksel.png",
+      "appStoreId": "6836993524",
       "playPackage": ""
     }
   ]

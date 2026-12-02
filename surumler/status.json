@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T10:36:31+00:00",
+ "generatedAt": "2026-12-02T13:38:38+00:00",
  "packages": [
   {
    "id": "cozycore",
@@ -128,7 +128,7 @@
    "repo": "tap-away",
    "planned": false,
    "pins": {
-    "cozycore": "0.89.0",
+    "cozycore": "0.92.0",
     "gridpuzzle": "0.1.0",
     "mobileservices": "1.6.0",
     "reactive": "1.1.2"
@@ -160,8 +160,8 @@
     "review": null,
     "testflight": {
      "version": "1.2",
-     "build": "31",
-     "date": "2026-12-01",
+     "build": "33",
+     "date": "2026-12-02",
      "expired": false
     }
    }

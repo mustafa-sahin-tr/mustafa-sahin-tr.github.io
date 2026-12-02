@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-02T02:32:56+00:00",
+ "generatedAt": "2026-12-02T10:36:31+00:00",
  "packages": [
   {
    "id": "cozycore",
    "name": "Cozy Core",
-   "latest": "0.91.0"
+   "latest": "0.92.0"
   },
   {
    "id": "mobileservices",
@@ -160,7 +160,7 @@
     "review": null,
     "testflight": {
      "version": "1.2",
-     "build": "30",
+     "build": "31",
      "date": "2026-12-01",
      "expired": false
     }

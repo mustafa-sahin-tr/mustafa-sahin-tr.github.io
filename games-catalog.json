@@ -21,11 +21,11 @@
     {
       "key": "tapaway",
       "bundleId": "com.mtafasahin.tapaway",
-      "name": { "tr": "Shoo!", "en": "Shoo!" },
-      "tagline": { "tr": "Kağıt okları doğru sırayla kaydır. Sakin bir mantık bulmacası", "en": "Tap the paper arrows in the right order. A calm logic puzzle" },
+      "name": { "tr": "Arrow Maze", "en": "Arrow Maze" },
+      "tagline": { "tr": "Resimli labirentteki okları doğru sırayla çıkar. Sakin bir mantık bulmacası", "en": "Slide the arrows out of a picture maze in the right order. A calm logic puzzle" },
       "iconUrl": "https://mustafa-sahin-tr.github.io/games-catalog-icons/tapaway.png",
       "appStoreId": "6820362189",
-      "playPackage": ""
+      "playPackage": "com.mtafasahin.tapaway"
     },
     {
       "key": "sudoku",

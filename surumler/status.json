@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T16:25:20+00:00",
+ "generatedAt": "2026-12-03T00:07:55+00:00",
  "packages": [
   {
    "id": "cozycore",
@@ -388,8 +388,8 @@
     "reactive": "1.1.2"
    },
    "project": {
-    "version": "1.0.2",
-    "androidCode": "3"
+    "version": "1.0.3",
+    "androidCode": "4"
    }
   },
   {

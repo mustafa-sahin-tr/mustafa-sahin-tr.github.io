@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T07:57:20+00:00",
+ "generatedAt": "2026-12-04T16:06:33+00:00",
  "packages": [
   {
    "id": "cozycore",
@@ -284,7 +284,7 @@
    "repo": "MustyKosu",
    "planned": false,
    "pins": {
-    "cozycore": "0.82.1",
+    "cozycore": "0.92.0",
     "mobileservices": "1.6.0",
     "reactive": "1.1.2"
    },
@@ -309,15 +309,10 @@
    },
    "ios": {
     "live": {
-     "version": "1.2",
-     "date": "2026-11-30"
-    },
-    "review": {
      "version": "1.3",
-     "state": "WAITING_FOR_REVIEW",
-     "release": "MANUAL",
-     "submitted": "2026-12-04T07:33:13.599Z"
+     "date": "2026-12-03"
     },
+    "review": null,
     "testflight": {
      "version": "1.3",
      "build": "14",

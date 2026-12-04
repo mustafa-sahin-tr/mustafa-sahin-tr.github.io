@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T13:37:47+00:00",
+ "generatedAt": "2026-12-04T03:41:09+00:00",
  "packages": [
   {
    "id": "cozycore",
@@ -158,15 +158,10 @@
    },
    "ios": {
     "live": {
-     "version": "1.1",
-     "date": "2026-11-21"
-    },
-    "review": {
      "version": "1.2",
-     "state": "PENDING_DEVELOPER_RELEASE",
-     "release": "MANUAL",
-     "submitted": null
+     "date": "2026-12-02"
     },
+    "review": null,
     "testflight": {
      "version": "1.2",
      "build": "34",
@@ -383,7 +378,7 @@
    "repo": "MustyPiksel",
    "planned": true,
    "pins": {
-    "cozycore": "0.85.0",
+    "cozycore": "0.92.0",
     "mobileservices": "1.6.0",
     "reactive": "1.1.2"
    },

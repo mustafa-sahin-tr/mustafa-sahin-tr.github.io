@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T05:31:52+00:00",
+ "generatedAt": "2026-12-05T14:38:41+00:00",
  "packages": [
   {
    "id": "cozycore",
@@ -284,7 +284,7 @@
    "repo": "MustyKosu",
    "planned": false,
    "pins": {
-    "cozycore": "0.92.0",
+    "cozycore": "0.93.0",
     "mobileservices": "1.6.0",
     "reactive": "1.1.2"
    },
@@ -376,7 +376,7 @@
   {
    "name": "Stitch Hoop: Yarn Unravel",
    "repo": "MustyPiksel",
-   "planned": true,
+   "planned": false,
    "pins": {
     "cozycore": "0.92.0",
     "mobileservices": "1.6.0",
@@ -385,6 +385,26 @@
    "project": {
     "version": "1.0.3",
     "androidCode": "4"
+   },
+   "bundle": "com.mtafasahin.piksel",
+   "android": {
+    "production": null,
+    "open": null,
+    "closed": null,
+    "internal": null
+   },
+   "ios": {
+    "live": {
+     "version": "1.0.3",
+     "date": "2026-12-03"
+    },
+    "review": null,
+    "testflight": {
+     "version": "1.0.3",
+     "build": "38",
+     "date": "2026-12-03",
+     "expired": false
+    }
    }
   },
   {

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T15:29:17+00:00",
+ "generatedAt": "2026-12-06T06:17:53+00:00",
  "packages": [
   {
    "id": "cozycore",
@@ -253,15 +253,10 @@
    },
    "ios": {
     "live": {
-     "version": "1.0",
-     "date": "2026-11-05"
-    },
-    "review": {
      "version": "1.0.1",
-     "state": "WAITING_FOR_REVIEW",
-     "release": "MANUAL",
-     "submitted": "2026-12-05T15:27:08.062Z"
+     "date": "2026-12-05"
     },
+    "review": null,
     "testflight": {
      "version": "1.0.1",
      "build": "7",
@@ -403,11 +398,16 @@
      "version": "1.0.3",
      "date": "2026-12-03"
     },
-    "review": null,
+    "review": {
+     "version": "1.0.4",
+     "state": "WAITING_FOR_REVIEW",
+     "release": "MANUAL",
+     "submitted": "2026-12-06T06:17:09.149Z"
+    },
     "testflight": {
-     "version": "1.0.3",
+     "version": "1.0.4",
      "build": "38",
-     "date": "2026-12-03",
+     "date": "2026-12-05",
      "expired": false
     }
    }
@@ -429,16 +429,33 @@
   {
    "name": "Deste: Word Solitaire",
    "repo": "MustyDeste",
-   "planned": true,
+   "planned": false,
    "pins": {
     "cards": "0.1.0",
-    "cozycore": "0.82.0",
+    "cozycore": "0.93.0",
     "mobileservices": "1.6.0",
     "reactive": "1.1.2"
    },
    "project": {
     "version": "1.0",
     "androidCode": "1"
+   },
+   "bundle": "com.mtafasahin.deste",
+   "android": null,
+   "ios": {
+    "live": null,
+    "review": {
+     "version": "1.0",
+     "state": "WAITING_FOR_REVIEW",
+     "release": "AFTER_APPROVAL",
+     "submitted": "2026-12-06T05:29:18.07Z"
+    },
+    "testflight": {
+     "version": "1.0",
+     "build": "1",
+     "date": "2026-12-05",
+     "expired": false
+    }
    }
   }
  ]

@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-08T02:01:10+00:00",
+ "generatedAt": "2026-12-08T08:51:00+00:00",
  "packages": [
   {
    "id": "cozycore",
    "name": "Cozy Core",
-   "latest": "0.101.0"
+   "latest": "0.102.0"
   },
   {
    "id": "mobileservices",
@@ -175,12 +175,12 @@
    "repo": "sudoku",
    "planned": false,
    "pins": {
-    "cozycore": "0.91.0",
+    "cozycore": "0.97.0",
     "mobileservices": "1.6.0",
     "reactive": "1.1.2"
    },
    "project": {
-    "version": "1.1.4",
+    "version": "1.2.0",
     "androidCode": "1"
    },
    "bundle": "com.mtafasahin.sudokutimerush",

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T18:28:34+00:00",
+ "generatedAt": "2026-12-08T19:36:48+00:00",
  "packages": [
   {
    "id": "cozycore",
@@ -302,13 +302,13 @@
     "production": null,
     "open": null,
     "closed": {
-     "version": "1.0",
-     "code": "2",
+     "version": "1.4",
+     "code": "6",
      "rollout": null
     },
     "internal": {
-     "version": "1.0",
-     "code": "2",
+     "version": "1.4",
+     "code": "6",
      "rollout": null
     }
    },

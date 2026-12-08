@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T10:22:48+00:00",
+ "generatedAt": "2026-12-08T15:10:06+00:00",
  "packages": [
   {
    "id": "cozycore",
@@ -186,8 +186,8 @@
    "bundle": "com.mtafasahin.sudokutimerush",
    "android": {
     "production": {
-     "version": "1.1.3",
-     "code": "433",
+     "version": "1.2.0",
+     "code": "477",
      "rollout": null
     },
     "open": null,
@@ -207,7 +207,12 @@
      "version": "1.1.3",
      "date": "2026-12-01"
     },
-    "review": null,
+    "review": {
+     "version": "1.2.0",
+     "state": "WAITING_FOR_REVIEW",
+     "release": "AFTER_APPROVAL",
+     "submitted": "2026-12-08T11:54:37.312Z"
+    },
     "testflight": {
      "version": "1.2.0",
      "build": "477",
@@ -233,8 +238,8 @@
     "reactive": "1.1.2"
    },
    "project": {
-    "version": "1.0",
-    "androidCode": "5"
+    "version": "1.0.1",
+    "androidCode": "6"
    },
    "bundle": "com.mtafasahin.terazi",
    "android": {
@@ -339,11 +344,15 @@
     "production": null,
     "open": null,
     "closed": {
-     "version": "1.0",
-     "code": "1",
+     "version": "1.1",
+     "code": "2",
      "rollout": null
     },
-    "internal": null
+    "internal": {
+     "version": "1.1",
+     "code": "2",
+     "rollout": null
+    }
    },
    "ios": {
     "live": {
@@ -390,19 +399,32 @@
    "android": {
     "production": null,
     "open": null,
-    "closed": null,
-    "internal": null
+    "closed": {
+     "version": "1.0.6",
+     "code": "7",
+     "rollout": null
+    },
+    "internal": {
+     "version": "1.0.6",
+     "code": "7",
+     "rollout": null
+    }
    },
    "ios": {
     "live": {
      "version": "1.0.5",
      "date": "2026-12-06"
     },
-    "review": null,
+    "review": {
+     "version": "1.0.6",
+     "state": "WAITING_FOR_REVIEW",
+     "release": "MANUAL",
+     "submitted": "2026-12-08T14:36:23.626Z"
+    },
     "testflight": {
-     "version": "1.0.5",
-     "build": "40",
-     "date": "2026-12-06",
+     "version": "1.0.6",
+     "build": "41",
+     "date": "2026-12-08",
      "expired": false
     }
    }
@@ -417,7 +439,7 @@
     "reactive": "1.1.2"
    },
    "project": {
-    "version": "1.1",
+    "version": "1.0",
     "androidCode": "1"
    }
   },

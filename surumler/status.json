@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T10:31:45+00:00",
+ "generatedAt": "2026-12-09T11:24:40+00:00",
  "packages": [
   {
    "id": "cozycore",
@@ -111,7 +111,7 @@
     "live": null,
     "review": {
      "version": "1.1",
-     "state": "IN_REVIEW",
+     "state": "REJECTED",
      "release": "MANUAL",
      "submitted": "2026-11-22T11:11:35.025Z"
     },
@@ -289,8 +289,8 @@
     "reactive": "1.1.2"
    },
    "project": {
-    "version": "1.4",
-    "androidCode": "6"
+    "version": "1.5",
+    "androidCode": "8"
    },
    "bundle": "com.mtafasahin.kosu",
    "android": {

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T05:49:06+00:00",
+ "generatedAt": "2026-12-09T10:31:45+00:00",
  "packages": [
   {
    "id": "cozycore",
@@ -111,7 +111,7 @@
     "live": null,
     "review": {
      "version": "1.1",
-     "state": "WAITING_FOR_REVIEW",
+     "state": "IN_REVIEW",
      "release": "MANUAL",
      "submitted": "2026-11-22T11:11:35.025Z"
     },
@@ -284,26 +284,26 @@
    "repo": "MustyKosu",
    "planned": false,
    "pins": {
-    "cozycore": "0.94.0",
+    "cozycore": "0.99.0",
     "mobileservices": "1.6.0",
     "reactive": "1.1.2"
    },
    "project": {
     "version": "1.4",
-    "androidCode": "5"
+    "androidCode": "6"
    },
    "bundle": "com.mtafasahin.kosu",
    "android": {
     "production": null,
     "open": null,
     "closed": {
-     "version": "1.4",
-     "code": "6",
+     "version": "1.5",
+     "code": "8",
      "rollout": null
     },
     "internal": {
-     "version": "1.4",
-     "code": "6",
+     "version": "1.5",
+     "code": "8",
      "rollout": null
     }
    },
@@ -312,11 +312,16 @@
      "version": "1.4",
      "date": "2026-12-05"
     },
-    "review": null,
+    "review": {
+     "version": "1.5",
+     "state": "WAITING_FOR_REVIEW",
+     "release": "MANUAL",
+     "submitted": "2026-12-09T10:30:59.059Z"
+    },
     "testflight": {
-     "version": "1.4",
-     "build": "15",
-     "date": "2026-12-05",
+     "version": "1.5",
+     "build": "16",
+     "date": "2026-12-09",
      "expired": false
     }
    }
@@ -430,7 +435,7 @@
    },
    "project": {
     "version": "1.0",
-    "androidCode": "1"
+    "androidCode": "17"
    }
   },
   {

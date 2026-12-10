@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T21:33:04+00:00",
+ "generatedAt": "2026-12-10T03:03:02+00:00",
  "packages": [
   {
    "id": "cozycore",
@@ -204,15 +204,10 @@
    },
    "ios": {
     "live": {
-     "version": "1.2.0",
-     "date": "2026-12-08"
-    },
-    "review": {
      "version": "1.2.1",
-     "state": "WAITING_FOR_REVIEW",
-     "release": "AFTER_APPROVAL",
-     "submitted": "2026-12-09T18:29:39.974Z"
+     "date": "2026-12-09"
     },
+    "review": null,
     "testflight": {
      "version": "1.2.1",
      "build": "491",
@@ -314,15 +309,10 @@
    },
    "ios": {
     "live": {
-     "version": "1.4",
-     "date": "2026-12-05"
-    },
-    "review": {
      "version": "1.5",
-     "state": "WAITING_FOR_REVIEW",
-     "release": "MANUAL",
-     "submitted": "2026-12-09T10:30:59.059Z"
+     "date": "2026-12-09"
     },
+    "review": null,
     "testflight": {
      "version": "1.5",
      "build": "16",

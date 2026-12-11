@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T15:08:31+00:00",
+ "generatedAt": "2026-12-11T15:47:01+00:00",
  "packages": [
   {
    "id": "cozycore",
@@ -91,8 +91,8 @@
    "bundle": "com.mtafasahin.dailydrop",
    "android": {
     "production": {
-     "version": "1.1.1",
-     "code": "390",
+     "version": "1.2",
+     "code": "461",
      "rollout": null
     },
     "open": null,
@@ -111,14 +111,14 @@
     "live": null,
     "review": {
      "version": "1.2",
-     "state": "REJECTED",
+     "state": "WAITING_FOR_REVIEW",
      "release": "MANUAL",
-     "submitted": "2026-11-22T11:11:35.025Z"
+     "submitted": "2026-12-11T15:46:19.177Z"
     },
     "testflight": {
-     "version": "1.1.1",
-     "build": "453",
-     "date": "2026-12-09",
+     "version": "1.2",
+     "build": "461",
+     "date": "2026-12-11",
      "expired": false
     }
    }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T18:14:49+00:00",
+ "generatedAt": "2026-12-13T21:06:27+00:00",
  "packages": [
   {
    "id": "cozycore",
@@ -85,14 +85,14 @@
     "reactive": "1.1.2"
    },
    "project": {
-    "version": "1.2",
+    "version": "1.2.1",
     "androidCode": "1"
    },
    "bundle": "com.mtafasahin.dailydrop",
    "android": {
     "production": {
-     "version": "1.2",
-     "code": "461",
+     "version": "1.2.1",
+     "code": "462",
      "rollout": null
     },
     "open": null,

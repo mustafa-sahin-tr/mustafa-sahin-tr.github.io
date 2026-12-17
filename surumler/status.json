@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T08:35:27+00:00",
+ "generatedAt": "2026-12-17T22:06:51+00:00",
  "packages": [
   {
    "id": "cozycore",
@@ -38,8 +38,8 @@
     "reactive": "1.1.2"
    },
    "project": {
-    "version": "1.21",
-    "androidCode": "53"
+    "version": "1.22",
+    "androidCode": "54"
    },
    "bundle": "com.mtafasahin.blockiotimerush",
    "android": {
@@ -65,11 +65,16 @@
      "version": "1.21",
      "date": "2026-12-06"
     },
-    "review": null,
+    "review": {
+     "version": "1.22",
+     "state": "WAITING_FOR_REVIEW",
+     "release": "MANUAL",
+     "submitted": "2026-12-17T21:00:17.469Z"
+    },
     "testflight": {
      "version": "1.22",
-     "build": "79",
-     "date": "2026-12-15",
+     "build": "93",
+     "date": "2026-12-17",
      "expired": false
     }
    }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T12:47:05+00:00",
+ "generatedAt": "2026-12-18T12:49:41+00:00",
  "packages": [
   {
    "id": "cozycore",
@@ -186,8 +186,8 @@
    "bundle": "com.mtafasahin.sudokutimerush",
    "android": {
     "production": {
-     "version": "1.2.2",
-     "code": "503",
+     "version": "1.2.3",
+     "code": "510",
      "rollout": null
     },
     "open": null,

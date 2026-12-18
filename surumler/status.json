@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T06:08:10+00:00",
+ "generatedAt": "2026-12-18T12:47:05+00:00",
  "packages": [
   {
    "id": "cozycore",
@@ -44,8 +44,8 @@
    "bundle": "com.mtafasahin.blockiotimerush",
    "android": {
     "production": {
-     "version": "1.21",
-     "code": "53",
+     "version": "1.23",
+     "code": "56",
      "rollout": null
     },
     "open": null,
@@ -55,8 +55,8 @@
      "rollout": null
     },
     "internal": {
-     "version": "1.21",
-     "code": "53",
+     "version": "1.23",
+     "code": "56",
      "rollout": null
     }
    },
@@ -180,7 +180,7 @@
     "reactive": "1.1.2"
    },
    "project": {
-    "version": "1.2.2",
+    "version": "1.2.3",
     "androidCode": "1"
    },
    "bundle": "com.mtafasahin.sudokutimerush",
@@ -207,11 +207,16 @@
      "version": "1.2.2",
      "date": "2026-12-11"
     },
-    "review": null,
+    "review": {
+     "version": "1.2.3",
+     "state": "WAITING_FOR_REVIEW",
+     "release": "AFTER_APPROVAL",
+     "submitted": "2026-12-18T12:35:01.597Z"
+    },
     "testflight": {
-     "version": "1.2.2",
-     "build": "503",
-     "date": "2026-12-11",
+     "version": "1.2.3",
+     "build": "510",
+     "date": "2026-12-18",
      "expired": false
     }
    }

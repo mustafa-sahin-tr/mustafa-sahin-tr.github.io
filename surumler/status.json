@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-20T21:38:03+00:00",
+ "generatedAt": "2026-12-21T23:12:37+00:00",
  "packages": [
   {
    "id": "cozycore",
    "name": "Cozy Core",
-   "latest": "0.102.0"
+   "latest": "0.103.0"
   },
   {
    "id": "mobileservices",
@@ -405,15 +405,10 @@
    },
    "ios": {
     "live": {
-     "version": "1.0.7",
-     "date": "2026-12-11"
-    },
-    "review": {
      "version": "1.0.8",
-     "state": "WAITING_FOR_REVIEW",
-     "release": "MANUAL",
-     "submitted": "2026-12-20T15:07:55.39Z"
+     "date": "2026-12-20"
     },
+    "review": null,
     "testflight": {
      "version": "1.0.8",
      "build": "43",

@@ -71,6 +71,15 @@
       "iconUrl": "https://mustafa-sahin-tr.github.io/games-catalog-icons/piksel.png",
       "appStoreId": "6836993524",
       "playPackage": ""
+    },
+    {
+      "key": "deste",
+      "bundleId": "com.mtafasahin.deste",
+      "name": { "tr": "Deste", "en": "Deste" },
+      "tagline": { "tr": "Sakin bir kelime solitaire: her kelimeyi kendi kategorisine koy, masayı temizle", "en": "A calm word solitaire: put every word on its category and clear the table" },
+      "iconUrl": "https://mustafa-sahin-tr.github.io/games-catalog-icons/deste.png",
+      "appStoreId": "6843153636",
+      "playPackage": ""
     }
   ]
 }

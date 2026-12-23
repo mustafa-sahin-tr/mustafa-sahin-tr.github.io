@@ -108,9 +108,13 @@ button{background:var(--accent);color:var(--accent-ink)}
   var go = document.getElementById("go");
   go.textContent = t.go;
   if (!valid) { document.getElementById("page").classList.add("missing"); return; }
-  var payload = (isCircle ? "SUDOKU-C-" : "SUDOKU-") + code;
+  // sudoku#332 (invite rewards, Core 0.104): a circle invite names its sharer's friend code (&r=); the game reads it
+  // from the copied text ("SUDOKU-C-ABCDEF r=K7MQ2X") or the app link, so a new player who joins counts as their invite.
+  var referrer = isCircle ? (query.get("r") || "").toUpperCase().replace(/[^0-9A-Z]/g, "") : "";
+  if (!/^[0-9ABCDEFGHJKMNPQRSTVWXYZ]{6}$/.test(referrer)) { referrer = ""; }
+  var payload = (isCircle ? "SUDOKU-C-" : "SUDOKU-") + code + (referrer ? " r=" + referrer : "");
   var SCHEME = "sudokucircles", PACKAGE = "com.mtafasahin.sudokutimerush";
-  var appPath = "invite?" + (isCircle ? "k=" : "c=") + code;
+  var appPath = "invite?" + (isCircle ? "k=" : "c=") + code + (referrer ? "&r=" + referrer : "");
   var left = false;
   function onLeave() { left = true; }
   document.addEventListener("visibilitychange", function () { if (document.hidden) { onLeave(); } });

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T22:57:27+00:00",
+ "generatedAt": "2026-12-24T06:06:55+00:00",
  "packages": [
   {
    "id": "cozycore",
@@ -483,6 +483,12 @@
     "version": "1.0",
     "androidCode": "1"
    }
+  },
+  {
+   "name": "Kibrit: Matchstick Puzzles",
+   "repo": "MustyKibrit",
+   "planned": true,
+   "pins": {}
   }
  ]
 }

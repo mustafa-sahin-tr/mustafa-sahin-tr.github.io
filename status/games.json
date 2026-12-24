@@ -23,6 +23,6 @@
     { "name": "Cıvata: Screw Sort Puzzle", "repo": "MustyCivata", "planned": true },
     { "name": "Deste: Word Solitaire", "repo": "MustyDeste", "bundle": "com.mtafasahin.deste" },
     { "name": "Heyelan: Kelime Bulmaca", "repo": "MustyHeyelan", "planned": true },
-    { "name": "Kibrit: Matchstick Puzzles", "repo": "MustyKibrit", "planned": true }
+    { "name": "Akıl Kutusu: Logic Puzzles", "repo": "MustyKibrit", "planned": true }
   ]
 }

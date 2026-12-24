@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T06:06:55+00:00",
+ "generatedAt": "2026-12-24T12:29:39+00:00",
  "packages": [
   {
    "id": "cozycore",
@@ -38,8 +38,8 @@
     "reactive": "1.1.2"
    },
    "project": {
-    "version": "1.22",
-    "androidCode": "54"
+    "version": "1.23",
+    "androidCode": "56"
    },
    "bundle": "com.mtafasahin.blockiotimerush",
    "android": {
@@ -65,11 +65,16 @@
      "version": "1.22",
      "date": "2026-12-17"
     },
-    "review": null,
+    "review": {
+     "version": "1.23",
+     "state": "WAITING_FOR_REVIEW",
+     "release": "MANUAL",
+     "submitted": "2026-12-24T12:27:57.316Z"
+    },
     "testflight": {
-     "version": "1.22",
-     "build": "93",
-     "date": "2026-12-17",
+     "version": "1.23",
+     "build": "94",
+     "date": "2026-12-24",
      "expired": false
     }
    }
@@ -471,8 +476,29 @@
    }
   },
   {
-   "name": "Heyelan: Kelime Bulmaca",
+   "name": "Heyelan: Word Landslide",
    "repo": "MustyHeyelan",
+   "planned": false,
+   "pins": {
+    "cozycore": "0.104.1",
+    "mobileservices": "1.6.0",
+    "reactive": "1.1.2"
+   },
+   "project": {
+    "version": "1.0",
+    "androidCode": "1"
+   },
+   "bundle": "com.mtafasahin.heyelan",
+   "android": null,
+   "ios": {
+    "live": null,
+    "review": null,
+    "testflight": null
+   }
+  },
+  {
+   "name": "Akıl Kutusu: Logic Puzzles",
+   "repo": "MustyKibrit",
    "planned": true,
    "pins": {
     "cozycore": "0.104.1",
@@ -483,12 +509,6 @@
     "version": "1.0",
     "androidCode": "1"
    }
-  },
-  {
-   "name": "Kibrit: Matchstick Puzzles",
-   "repo": "MustyKibrit",
-   "planned": true,
-   "pins": {}
   }
  ]
 }

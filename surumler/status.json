@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T06:01:15+00:00",
+ "generatedAt": "2026-12-28T06:36:52+00:00",
  "packages": [
   {
    "id": "cozycore",
@@ -503,6 +503,24 @@
    "project": {
     "version": "1.0",
     "androidCode": "1"
+   }
+  },
+  {
+   "name": "Find It If You Can: Search",
+   "repo": "MustyArama",
+   "planned": false,
+   "pins": {},
+   "bundle": "com.mtafasahin.arama",
+   "android": null,
+   "ios": {
+    "live": null,
+    "review": null,
+    "testflight": {
+     "version": "1.0",
+     "build": "17",
+     "date": "2026-12-22",
+     "expired": false
+    }
    }
   }
  ]

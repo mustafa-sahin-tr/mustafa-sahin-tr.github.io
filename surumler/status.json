@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T05:54:26+00:00",
+ "generatedAt": "2026-12-30T11:02:39+00:00",
  "packages": [
   {
    "id": "cozycore",
@@ -207,9 +207,9 @@
     },
     "review": null,
     "testflight": {
-     "version": "1.2.7",
-     "build": "530",
-     "date": "2026-12-29",
+     "version": "1.2.8",
+     "build": "532.1",
+     "date": "2026-12-30",
      "expired": false
     }
    }
@@ -393,13 +393,13 @@
     "production": null,
     "open": null,
     "closed": {
-     "version": "1.0.6",
-     "code": "7",
+     "version": "1.0.9",
+     "code": "12",
      "rollout": null
     },
     "internal": {
-     "version": "1.0.6",
-     "code": "7",
+     "version": "1.0.9",
+     "code": "12",
      "rollout": null
     }
    },
@@ -412,7 +412,7 @@
      "version": "1.0.9",
      "state": "WAITING_FOR_REVIEW",
      "release": "MANUAL",
-     "submitted": "2026-12-30T05:53:39.057Z"
+     "submitted": "2026-12-30T07:05:16.336Z"
     },
     "testflight": {
      "version": "1.0.9",

@@ -59,6 +59,9 @@ button{background:var(--accent);color:var(--accent-ink)}
           circleTitle: "Çembere davet", circleLead: "Bir arkadaşın seni Sudoku Circles'ta çemberine çağırıyor: her gün aynı bulmaca, yalnız çemberin sıralaması.",
           circleLabel: "Çember kodu", circleDone: "Kod kopyalandı. Oyunda Çemberler'i açınca katılmak isteyip istemediğin sorulacak.",
           invites: ["", " seni ", " çemberine davet ediyor"], circleLeadNamed: "Her gün herkes aynı bulmacayı çözer; çemberin kendi sıralaması olur.",
+          puzzleTitle: "Bu bulmacada süremi geç!", puzzleTitleNamed: ["", " bu bulmacayı ", " sürede çözdü"],
+          puzzleLead: "Aynı bulmacayı aç ve daha hızlı çöz. Oyun yüklü değilse mağazadan indir, sonra bu sayfaya dönüp yeniden dokun.",
+          puzzleLabel: "Geçilecek süre", puzzleGo: "Bulmacayı aç", puzzleDone: "Oyunu yükledikten sonra bu bağlantıya yeniden dokun.",
           ios: "App Store'dan indir", android: "Google Play'den indir" },
     en: { title: "Join the Daily Race", lead: "A friend invites you to race the same sudoku every day in Sudoku Circles.",
           label: "Friend code", go: "Copy the code and open the game", done: "Code copied. It will be ready when you open Friends in the game.",
@@ -66,6 +69,9 @@ button{background:var(--accent);color:var(--accent-ink)}
           circleTitle: "Join a circle", circleLead: "A friend invites you to their circle in Sudoku Circles: the same puzzle every day, a ranking of your own.",
           circleLabel: "Circle code", circleDone: "Code copied. Open Circles in the game and you'll be asked to join.",
           invites: ["", " invites you to the ", " circle"], circleLeadNamed: "Everyone solves the same puzzle every day; the circle has a ranking of its own.",
+          puzzleTitle: "Beat my time on this puzzle!", puzzleTitleNamed: ["", " solved this puzzle in ", ""],
+          puzzleLead: "Open the very same puzzle and solve it faster. If you don't have the game yet, get it from the store, then come back here and tap again.",
+          puzzleLabel: "Time to beat", puzzleGo: "Open the puzzle", puzzleDone: "Once the game is installed, tap this link again.",
           ios: "Get it on the App Store", android: "Get it on Google Play" }
   };
   var lang = (navigator.language || "en").toLowerCase().indexOf("tr") === 0 ? "tr" : "en";
@@ -77,6 +83,16 @@ button{background:var(--accent);color:var(--accent-ink)}
   if (isCircle) { t.title = t.circleTitle; t.lead = t.circleLead; t.label = t.circleLabel; t.done = t.circleDone; }
   var code = raw.toUpperCase().replace(/[^0-9A-Z]/g, "");
   var valid = /^[0-9ABCDEFGHJKMNPQRSTVWXYZ]{6}$/.test(code);
+  // sudoku#345: a won puzzle (?p= the puzzle, t= the seconds, by= the name, r= the friend code). The game checks the
+  // puzzle itself; here only its shape. Nothing is typed in, so the card shows the time to beat instead of a code.
+  var puzzle = query.get("p") || "", seconds = parseInt(query.get("t") || "", 10);
+  var isPuzzle = /^1[0-9A-Za-z]{1,47}$/.test(puzzle) && seconds > 0 && seconds <= 86400;
+  if (isPuzzle) {
+    valid = true; isCircle = false;
+    var pad = function (n) { return (n < 10 ? "0" : "") + n; };
+    code = (seconds >= 3600 ? Math.floor(seconds / 3600) + ":" : "") + pad(Math.floor(seconds / 60) % 60) + ":" + pad(seconds % 60);
+    t.title = t.puzzleTitle; t.lead = t.puzzleLead; t.label = t.puzzleLabel; t.go = t.puzzleGo; t.done = t.puzzleDone;
+  }
   var ua = navigator.userAgent || "";
   var isIos = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
   var isAndroid = /Android/.test(ua);
@@ -88,7 +104,7 @@ button{background:var(--accent);color:var(--accent-ink)}
   if (isAndroid) { ios.style.display = "none"; }
   // #222: "igmo77 invites you to the Family circle" and the circle's message, from the link (plain text only).
   function field(key, max) { var v = (query.get(key) || "").replace(/\s+/g, " ").trim(); return v.length > max ? v.slice(0, max) + "…" : v; }
-  var circleName = isCircle ? field("n", 32) : "", inviter = isCircle ? field("by", 24) : "", message = isCircle ? field("m", 80) : "";
+  var circleName = isCircle ? field("n", 32) : "", inviter = isCircle || isPuzzle ? field("by", 24) : "", message = isCircle ? field("m", 80) : "";
   var title = document.getElementById("title");
   if (circleName && inviter) {
     var parts = [t.invites[0], inviter, t.invites[1], circleName, t.invites[2]];
@@ -99,6 +115,10 @@ button{background:var(--accent);color:var(--accent-ink)}
     }
     t.lead = t.circleLeadNamed;
     document.title = inviter + " · " + circleName + " · Sudoku Circles";
+  } else if (isPuzzle && inviter) {
+    var who = document.createElement("span"); who.className = "name"; who.textContent = inviter;
+    title.append(t.puzzleTitleNamed[0], who, t.puzzleTitleNamed[1] + code + t.puzzleTitleNamed[2]);
+    document.title = inviter + " · " + code + " · Sudoku Circles";
   } else { title.textContent = t.title; }
   if (message) { var note = document.getElementById("note"); note.textContent = "“" + message + "”"; note.hidden = false; }
   android.textContent = t.android; ios.textContent = t.ios;
@@ -110,11 +130,15 @@ button{background:var(--accent);color:var(--accent-ink)}
   if (!valid) { document.getElementById("page").classList.add("missing"); return; }
   // sudoku#332 (invite rewards, Core 0.104): a circle invite names its sharer's friend code (&r=); the game reads it
   // from the copied text ("SUDOKU-C-ABCDEF r=K7MQ2X") or the app link, so a new player who joins counts as their invite.
-  var referrer = isCircle ? (query.get("r") || "").toUpperCase().replace(/[^0-9A-Z]/g, "") : "";
+  var referrer = isCircle || isPuzzle ? (query.get("r") || "").toUpperCase().replace(/[^0-9A-Z]/g, "") : "";
   if (!/^[0-9ABCDEFGHJKMNPQRSTVWXYZ]{6}$/.test(referrer)) { referrer = ""; }
   var payload = (isCircle ? "SUDOKU-C-" : "SUDOKU-") + code + (referrer ? " r=" + referrer : "");
+  if (isPuzzle) { payload = referrer ? "SUDOKU-" + referrer : ""; }
   var SCHEME = "sudokucircles", PACKAGE = "com.mtafasahin.sudokutimerush";
   var appPath = "invite?" + (isCircle ? "k=" : "c=") + code + (referrer ? "&r=" + referrer : "");
+  if (isPuzzle) {
+    appPath = "invite?p=" + puzzle + "&t=" + seconds + (inviter ? "&by=" + encodeURIComponent(inviter) : "") + (referrer ? "&r=" + referrer : "");
+  }
   var left = false;
   function onLeave() { left = true; }
   document.addEventListener("visibilitychange", function () { if (document.hidden) { onLeave(); } });
@@ -127,7 +151,7 @@ button{background:var(--accent);color:var(--accent-ink)}
     document.body.removeChild(area);
   }
   go.addEventListener("click", function () {
-    var copied = navigator.clipboard && navigator.clipboard.writeText ? navigator.clipboard.writeText(payload) : Promise.reject();
+    var copied = !payload ? Promise.resolve() : navigator.clipboard && navigator.clipboard.writeText ? navigator.clipboard.writeText(payload) : Promise.reject();
     copied.catch(copyFallback).then(function () {
       document.getElementById("done").textContent = t.done;
       var store = isIos ? (hasIos ? ios.href : null) : isAndroid ? android.href : null;

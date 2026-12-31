@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T15:33:53+00:00",
+ "generatedAt": "2026-12-31T16:33:41+00:00",
  "packages": [
   {
    "id": "cozycore",
@@ -385,7 +385,7 @@
    "repo": "MustyPiksel",
    "planned": false,
    "pins": {
-    "cozycore": "0.92.0",
+    "cozycore": "0.99.0",
     "mobileservices": "1.6.0",
     "reactive": "1.1.2"
    },
